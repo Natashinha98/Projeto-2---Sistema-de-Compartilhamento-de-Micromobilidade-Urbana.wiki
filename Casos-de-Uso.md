@@ -81,7 +81,7 @@
 
 | Campo | Descrição |
 |---|---|
-| **Atores** | Administrador, Equipe Operacional |
+| **Atores** | Equipe Operacional |
 | **Pré-condição** | Ator autenticado e com permissão de gerenciamento. |
 | **Pós-condição** | Zonas e regras de circulação atualizadas no sistema. |
 | **Fluxo principal** | 1. Ator acessa o módulo de zonas.<br>2. Sistema exibe o mapa administrativo.<br>3. Ator cadastra ou edita uma zona.<br>4. Ator define o tipo da zona: estacionamento permitido, área proibida, estação de alta demanda ou velocidade reduzida.<br>5. Sistema valida a área informada.<br>6. Sistema salva a zona e suas regras. |
@@ -93,9 +93,12 @@
 
 | Campo | Descrição |
 |---|---|
-| **Atores** | Administrador, Equipe Operacional |
+| **Atores** | Administrador |
 | **Pré-condição** | Existem dados de viagens, veículos e pagamentos registrados. |
 | **Pós-condição** | Relatório operacional gerado. |
 | **Fluxo principal** | 1. Ator acessa a área de relatórios.<br>2. Ator escolhe o tipo de relatório.<br>3. Sistema consulta os dados registrados.<br>4. Sistema gera relatório de utilização por região, faturamento diário ou alertas operacionais.<br>5. Ator visualiza o relatório gerado. |
 | **Fluxo alternativo** | 2a. Ator não informa filtros.<br>2a.1. Sistema utiliza filtros padrão. |
 | **Fluxo de exceção** | 3a. Erro ao consultar os dados.<br>3a.1. Sistema informa falha na geração do relatório. |
+
+
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/4e532a80-6ec4-4e02-9ecd-f4956ce4d374" />
