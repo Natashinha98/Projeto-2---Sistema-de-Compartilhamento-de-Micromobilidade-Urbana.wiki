@@ -2,8 +2,6 @@
 
 Esta página apresenta os diagramas de sequência do **Sistema de Compartilhamento de Micromobilidade Urbana**.
 
-Os diagramas de sequência descrevem a troca de mensagens entre os principais participantes do sistema durante a execução de casos de uso específicos.
-
 ---
 
 ## Reservar Veículo
