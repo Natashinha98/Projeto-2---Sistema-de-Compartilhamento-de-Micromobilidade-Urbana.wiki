@@ -2,8 +2,6 @@
 
 Esta página apresenta os diagramas de classes do **Sistema de Compartilhamento de Micromobilidade Urbana**.
 
-Para facilitar a visualização, os diagramas foram divididos por domínio. O diagrama completo é apresentado ao final como referência geral.
-
 ---
 
 ## Visão Geral
