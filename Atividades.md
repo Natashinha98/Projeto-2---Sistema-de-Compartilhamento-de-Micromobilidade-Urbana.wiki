@@ -2,8 +2,6 @@
 
 Esta página apresenta os diagramas de atividades do **Sistema de Compartilhamento de Micromobilidade Urbana**.
 
-Os diagramas de atividades descrevem os fluxos operacionais do sistema, mostrando a sequência de ações, decisões e resultados esperados durante o uso do serviço.
-
 ---
 
 ## Ciclo de Uso do Serviço
