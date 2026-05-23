@@ -45,7 +45,7 @@ Esta página descreve os principais casos de uso do **Sistema de Compartilhament
 
 | Campo | Descrição |
 |---|---|
-| **Atores** | Usuário, Gateway de Pagamento |
+| **Atores** | Usuário, Gateway de Pagamento, Serviço GPS/Mapa |
 | **Pré-condição** | Existe uma viagem em andamento. |
 | **Pós-condição** | Viagem encerrada, pagamento registrado, histórico atualizado e veículo com estado atualizado. |
 | **Fluxo principal** | 1. Usuário solicita a finalização da viagem.<br>2. Sistema obtém a localização atual do veículo.<br>3. Sistema valida se o veículo está em uma área permitida para estacionamento.<br>4. Sistema calcula o valor base da corrida conforme tempo de uso, tipo de veículo e município de operação.<br>5. Sistema aplica o desconto do pacote do usuário, quando houver.<br>6. Se houver vínculo acadêmico comprovado, sistema aplica 20% de desconto sobre o valor dos minutos rodados.<br>7. Se houver créditos disponíveis, sistema aplica os créditos na cobrança.<br>8. Sistema envia a cobrança ao Gateway de Pagamento.<br>9. Gateway confirma o pagamento.<br>10. Sistema finaliza a viagem e registra o histórico.<br>11. Sistema atualiza o estado do veículo. |
@@ -71,7 +71,7 @@ Esta página descreve os principais casos de uso do **Sistema de Compartilhament
 
 | Campo | Descrição |
 |---|---|
-| **Atores** | Equipe Operacional |
+| **Atores** | Equipe Operacional, Sistema de Monitoramento, Serviço GPS/Mapa |
 | **Pré-condição** | Existem veículos em operação. |
 | **Pós-condição** | Frota monitorada e alertas operacionais tratados. |
 | **Fluxo principal** | 1. Equipe Operacional acessa o painel operacional.<br>2. Sistema exibe veículos no mapa operacional.<br>3. Sistema atualiza a posição GPS dos veículos em uso a cada minuto.<br>4. Sistema identifica bateria baixa, defeito reportado ou veículo parado há mais de 24 horas.<br>5. Sistema gera alertas e ordens de serviço quando necessário.<br>6. Equipe Operacional acompanha e trata as ocorrências geradas. |
@@ -145,9 +145,35 @@ Esta página descreve os principais casos de uso do **Sistema de Compartilhament
 
 ---
 
+## UC-12 — Consultar histórico de viagens
+
+| Campo | Descrição |
+|---|---|
+| **Atores** | Usuário |
+| **Pré-condição** | Usuário autenticado e com acesso à sua conta. |
+| **Pós-condição** | Histórico de viagens do usuário exibido. |
+| **Fluxo principal** | 1. Usuário acessa a área de histórico de viagens.<br>2. Sistema consulta as viagens vinculadas ao usuário.<br>3. Sistema exibe as viagens realizadas, com data, veículo utilizado, duração, valor e status do pagamento. |
+| **Fluxo alternativo** | 2a. Usuário ainda não realizou viagens.<br>2a.1. Sistema informa que não há viagens registradas. |
+| **Fluxo de exceção** | 2b. Erro ao consultar o histórico.<br>2b.1. Sistema informa falha temporária e solicita nova tentativa. |
+
+---
+
+## UC-13 — Consultar créditos
+
+| Campo | Descrição |
+|---|---|
+| **Atores** | Usuário |
+| **Pré-condição** | Usuário autenticado e com acesso à sua conta. |
+| **Pós-condição** | Saldo de créditos do usuário exibido. |
+| **Fluxo principal** | 1. Usuário acessa a área de créditos.<br>2. Sistema consulta o saldo de créditos disponível.<br>3. Sistema exibe o saldo atual e, quando houver, a origem dos créditos promocionais. |
+| **Fluxo alternativo** | 2a. Usuário não possui créditos disponíveis.<br>2a.1. Sistema informa saldo igual a zero. |
+| **Fluxo de exceção** | 2b. Erro ao consultar créditos.<br>2b.1. Sistema informa falha temporária e solicita nova tentativa. |
+
+---
+
 # Diagramas de Casos de Uso
 
-Os diagramas de casos de uso foram divididos por contexto funcional para facilitar a visualização.
+Os diagramas de casos de uso foram divididos por contexto funcional para melhorar a legibilidade.
 
 ## Visão Geral
 
