@@ -38,23 +38,3 @@ Apresenta os fluxos operacionais do sistema.
 Apresenta a troca de mensagens entre os participantes do sistema durante a execução de casos de uso específicos.
 
 ---
-
-## Estrutura dos Arquivos
-
-Os arquivos dos diagramas estão organizados no repositório na pasta:
-
-```text
-diagramas/
-├── 01_casos_de_uso/
-├── 02_classes/
-├── 03_estado/
-├── 04_atividades/
-└── 05_sequencia/
-```
-
-Cada diagrama possui:
-
-- arquivo `.puml`, com o código PlantUML;
-- arquivo `.svg`, usado para exibição na wiki.
-
----
