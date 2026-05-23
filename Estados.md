@@ -1,6 +1,6 @@
 # Diagramas de Estados
 
-Um diagrama de estados para cada classe do sistema que possui ciclo de vida próprio.
+
 
 ---
 
@@ -8,7 +8,7 @@ Um diagrama de estados para cada classe do sistema que possui ciclo de vida pró
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+
     state "Em Andamento" as A
     state "Pendente de Pagamento" as P
     state "Finalizada" as F
@@ -26,7 +26,7 @@ stateDiagram-v2
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+
     state "Ativa" as A
     state "Convertida" as C
     state "Expirada" as E
@@ -47,7 +47,7 @@ stateDiagram-v2
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+
     state "Pendente" as P
     state "Aprovado" as A
     state "Recusado" as R
@@ -66,7 +66,7 @@ stateDiagram-v2
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+
     state "Aberta" as A
     state "Em Andamento" as E
     state "Concluída" as C
@@ -83,7 +83,7 @@ stateDiagram-v2
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+
     state "Pendente" as P
     state "Aprovado" as A
     state "Recusado" as R
