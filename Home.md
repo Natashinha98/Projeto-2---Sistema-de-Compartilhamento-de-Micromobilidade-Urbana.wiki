@@ -33,7 +33,7 @@ Apresenta os fluxos operacionais do sistema.
 
 ---
 
-### [Sequência](Sequencia)
+### [Sequência](Sequência)
 
 Apresenta a troca de mensagens entre os participantes do sistema durante a execução de casos de uso específicos.
 
