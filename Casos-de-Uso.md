@@ -147,32 +147,46 @@ Esta página descreve os principais casos de uso do **Sistema de Compartilhament
 
 # Diagramas de Casos de Uso
 
-Os diagramas de casos de uso foram divididos por contexto funcional para melhorar a legibilidade.
+Os diagramas de casos de uso foram divididos por contexto funcional para facilitar a visualização.
 
 ## Visão Geral
 
 ![Casos de Uso — Visão Geral](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/01_CasosDeUso_VisaoGeral.svg)
 
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/01_CasosDeUso_VisaoGeral.puml)
+
 ## Uso do Serviço
 
 ![Casos de Uso — Uso do Serviço](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/02_CasosDeUso_UsoDoServico.svg)
+
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/02_CasosDeUso_UsoDoServico.puml)
 
 ## Encerramento, Tarifação e Pagamento
 
 ![Casos de Uso — Encerramento, Tarifação e Pagamento](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/03_CasosDeUso_EncerramentoPagamento.svg)
 
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/03_CasosDeUso_EncerramentoPagamento.puml)
+
 ## Administração: Frota e Tarifas
 
 ![Casos de Uso — Administração: Frota e Tarifas](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/04A_CasosDeUso_Admin_FrotaETarifas.svg)
+
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/04A_CasosDeUso_Admin_FrotaETarifas.puml)
 
 ## Administração: Zonas e Relatórios
 
 ![Casos de Uso — Administração: Zonas e Relatórios](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/04B_CasosDeUso_Admin_ZonasERelatorios.svg)
 
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/04B_CasosDeUso_Admin_ZonasERelatorios.puml)
+
 ## Monitoramento Operacional
 
 ![Casos de Uso — Monitoramento Operacional](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/05A_CasosDeUso_MonitoramentoOperacional.svg)
 
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/05A_CasosDeUso_MonitoramentoOperacional.puml)
+
 ## Ordens de Serviço e Manutenção
 
 ![Casos de Uso — Ordens de Serviço e Manutenção](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/01_casos_de_uso/05B_CasosDeUso_OrdensDeServico.svg)
+
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/01_casos_de_uso/05B_CasosDeUso_OrdensDeServico.puml)
