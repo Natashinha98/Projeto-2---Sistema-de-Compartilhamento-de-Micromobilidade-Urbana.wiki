@@ -1,7 +1,5 @@
 # Casos de Uso
 
-## Casos de Uso Simplificados
-
 ---
 
 ## UC-01 — Consultar veículos disponíveis
