@@ -66,3 +66,24 @@ O fluxo contempla:
 [Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/05_sequencia/DiagramaSequencia_FinalizarViagemEPagar.puml)
 
 ---
+
+## Gerar Ordem de Serviço / Monitoramento Operacional
+
+Este diagrama representa o fluxo operacional de geração e tratamento de ordens de serviço a partir do monitoramento da frota.
+
+O fluxo contempla:
+
+- monitoramento da frota pelo sistema;
+- consulta de bateria, posição e última atualização do veículo;
+- identificação de bateria abaixo de 10%;
+- tratamento de defeito reportado;
+- identificação de veículo parado há mais de 24 horas;
+- criação automática de ordem de serviço;
+- notificação da equipe operacional;
+- visualização e execução da ordem;
+- atualização do estado do veículo;
+- conclusão da ordem de serviço.
+
+![Diagrama de Sequência — Gerar Ordem de Serviço](https://raw.githubusercontent.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/main/diagramas/05_sequencia/DiagramaSequencia_GerarOrdemServico.svg)
+
+[Ver arquivo PlantUML](https://github.com/Natashinha98/Projeto-2---Sistema-de-Compartilhamento-de-Micromobilidade-Urbana/blob/main/diagramas/05_sequencia/DiagramaSequencia_GerarOrdemServico.puml)
