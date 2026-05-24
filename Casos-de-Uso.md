@@ -1,5 +1,7 @@
 # Casos de Uso
 
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/0cef4998-0d23-4d0b-b03b-5d3501f823b4" />
+
 ---
 
 ## UC-01 — Consultar veículos disponíveis
@@ -33,9 +35,10 @@
 | Campo | Descrição |
 |---|---|
 | Atores | Usuário |
-| Pré-condição | Usuário autenticado, veículo disponível ou reservado e forma de pagamento cadastrada. |
+| Pré-condição | Usuário autenticado, veículo disponível ou reservado pelo próprio usuário e forma de pagamento cadastrada. |
 | Pós-condição | Viagem iniciada e veículo em uso. |
-| Fluxo principal | 1. Usuário lê o QR Code do veículo.<br>2. Sistema identifica o veículo.<br>3. Sistema verifica se o veículo foi reservado pelo usuário.<br>4. Sistema desbloqueia o veículo.<br>5. Sistema altera o estado para "Em Uso".<br>6. Sistema inicia o registro da viagem e do GPS. |
+| Fluxo principal | 1. Usuário lê o QR Code do veículo.<br>2. Sistema identifica o veículo.<br>3. Sistema verifica se o veículo está disponível ou reservado pelo próprio usuário.<br>4. Sistema desbloqueia o veículo.<br>5. Sistema altera o estado para "Em Uso".<br>6. Sistema inicia o registro da viagem e do GPS. |
+| Fluxo alternativo | 3a. Veículo está disponível e não havia reserva prévia.<br>3a.1. Sistema permite o desbloqueio imediato via QR Code. |
 | Fluxo de exceção | 3b. Veículo indisponível ou reservado por outro usuário.<br>3b.1. Sistema impede o início da viagem. |
 
 ---
@@ -83,7 +86,7 @@
 
 | Campo | Descrição |
 |---|---|
-| Atores | Equipe Operacional |
+| Atores | Administrador, Equipe Operacional |
 | Pré-condição | Ator autenticado e com permissão de gerenciamento. |
 | Pós-condição | Zonas e regras de circulação atualizadas no sistema. |
 | Fluxo principal | 1. Ator acessa o módulo de zonas.<br>2. Sistema exibe o mapa administrativo.<br>3. Ator cadastra ou edita uma zona.<br>4. Ator define o tipo da zona: estacionamento permitido, área proibida, estação de alta demanda ou velocidade reduzida.<br>5. Sistema valida a área informada.<br>6. Sistema salva a zona e suas regras. |
@@ -99,10 +102,6 @@
 | Atores | Administrador |
 | Pré-condição | Existem dados de viagens, veículos e pagamentos registrados. |
 | Pós-condição | Relatório operacional gerado. |
-| Fluxo principal | 1. Ator acessa a área de relatórios.<br>2. Ator escolhe o tipo de relatório.<br>3. Sistema consulta os dados registrados.<br>4. Sistema gera relatório de utilização por região, faturamento diário ou alertas operacionais.<br>5. Ator visualiza o relatório gerado. |
-| Fluxo alternativo | 2a. Ator não informa filtros.<br>2a.1. Sistema utiliza filtros padrão. |
+| Fluxo principal | 1. Administrador acessa a área de relatórios.<br>2. Administrador escolhe o tipo de relatório.<br>3. Sistema consulta os dados registrados.<br>4. Sistema gera relatório de utilização por região, faturamento diário ou alertas operacionais.<br>5. Administrador visualiza o relatório gerado. |
+| Fluxo alternativo | 2a. Administrador não informa filtros.<br>2a.1. Sistema utiliza filtros padrão. |
 | Fluxo de exceção | 3a. Erro ao consultar os dados.<br>3a.1. Sistema informa falha na geração do relatório. |
-
-
-
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/0cef4998-0d23-4d0b-b03b-5d3501f823b4" />
