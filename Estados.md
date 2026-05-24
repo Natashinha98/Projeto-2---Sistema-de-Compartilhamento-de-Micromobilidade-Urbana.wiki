@@ -96,3 +96,32 @@ stateDiagram-v2
 ```
 
 ---
+## Veículo
+
+```mermaid
+stateDiagram-v2
+    direction LR
+
+    state "Disponível" as D
+    state "Reservado" as R
+    state "Em Uso" as U
+    state "Bateria Crítica" as B
+    state "Recolhido" as C
+    state "Manutenção" as M
+
+    [*] --> D : cadastrar veículo
+
+    D --> R : reservar
+    R --> D : expirar/cancelar
+    R --> U : desbloquear no prazo
+    D --> U : desbloqueio imediato
+
+    U --> D : finalizar viagem
+    U --> B : bateria <= 10%
+    U --> M : defeito reportado
+
+    B --> C : recolher
+    C --> M : encaminhar
+    M --> D : liberar para uso
+```
+---
