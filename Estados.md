@@ -125,3 +125,166 @@ stateDiagram-v2
     M --> D : liberar para uso
 ```
 ---
+
+## Usuário
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Cadastrado" as C
+    state "Consultando Veículos" as CV
+    state "Com Reserva" as R
+    state "Em Viagem" as V
+    state "Pagamento Pendente" as P
+
+    [*] --> C : cadastrar usuário
+
+    C --> CV : consultar veículos
+
+    CV --> R : reservar veículo
+    CV --> V : desbloqueio imediato
+
+    R --> V : iniciar viagem
+    R --> C : reserva expira/cancela
+
+    V --> C : finalizar [pagamento aprovado]
+    V --> P : finalizar [pagamento recusado]
+
+    P --> C : regularizar pagamento
+```
+
+---
+
+## GPS
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Aguardando Sinal" as A
+    state "Localizando" as L
+    state "Posição Registrada" as P
+    state "Zona Validada" as Z
+    state "Falha de Localização" as F
+
+    [*] --> A : iniciar GPS
+
+    A --> L : sinal encontrado
+    A --> F : sinal indisponível
+
+    L --> P : registrar posição
+    P --> Z : consultar zona
+
+    F --> A : tentar novamente
+
+    Z --> [*]
+```
+
+---
+
+## Zona
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Criada" as C
+    state "Configurada" as G
+    state "Ativa" as A
+    state "Editada" as E
+    state "Inativa" as I
+
+    [*] --> C : cadastrar zona
+
+    C --> G : definir tipo e regras
+    G --> A : validar área
+
+    A --> E : editar zona
+    E --> G : salvar alterações
+
+    A --> I : desativar/remover
+    I --> A : reativar
+
+    A --> [*]
+```
+
+---
+
+## Administrador
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Autenticado" as A
+    state "Gerenciando Frota" as F
+    state "Gerenciando Zonas" as Z
+    state "Gerando Relatório" as R
+    state "Ação Concluída" as C
+
+    [*] --> A : login
+
+    A --> F : acessar frota
+    A --> Z : acessar zonas
+    A --> R : acessar relatórios
+
+    F --> C : salvar alterações
+    Z --> C : salvar regras
+    R --> C : gerar relatório
+
+    C --> A : voltar ao painel
+```
+
+---
+
+## Relatório
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Solicitado" as S
+    state "Coletando Dados" as D
+    state "Gerado" as G
+    state "Exportado" as E
+    state "Erro" as X
+
+    [*] --> S : solicitar relatório
+
+    S --> D : consultar dados
+
+    D --> G : dados encontrados
+    D --> X : erro na consulta
+
+    G --> E : exportar
+    G --> [*] : apenas visualizar
+
+    X --> S : tentar novamente
+
+    E --> [*]
+```
+
+---
+
+## Equipe Operacional
+
+```mermaid
+stateDiagram-v2
+    direction TB
+
+    state "Autenticada" as A
+    state "Monitorando Frota" as M
+    state "Analisando Alerta" as L
+    state "Tratando Ordem" as O
+    state "Atendimento Finalizado" as F
+
+    [*] --> A : login
+
+    A --> M : acessar painel operacional
+    M --> L : alerta identificado
+    L --> O : assumir ordem de serviço
+    O --> F : concluir atendimento
+
+    F --> M : voltar ao monitoramento
+```
