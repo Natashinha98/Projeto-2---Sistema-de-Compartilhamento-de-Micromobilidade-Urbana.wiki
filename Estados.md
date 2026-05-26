@@ -20,26 +20,6 @@ stateDiagram-v2
     F --> [*]
 ```
 
----
-
-## Reserva
-
-```mermaid
-stateDiagram-v2
-
-    state "Ativa" as A
-    state "Convertida" as C
-    state "Expirada" as E
-    state "Cancelada" as X
-
-    [*] --> A : criar reserva
-    A --> C : desbloquear [dentro do prazo]
-    A --> E : prazo de 5 min expira
-    A --> X : cancelar()
-    C --> [*]
-    E --> [*]
-    X --> [*]
-```
 
 ---
 
@@ -77,23 +57,7 @@ stateDiagram-v2
     C --> [*]
 ```
 
----
 
-## Vínculo Acadêmico
-
-```mermaid
-stateDiagram-v2
-
-    state "Pendente" as P
-    state "Aprovado" as A
-    state "Recusado" as R
-
-    [*] --> P : solicitar comprovação
-    P --> A : documentação validada
-    P --> R : documentação recusada
-    R --> P : reenviar documentação
-    A --> [*]
-```
 
 ---
 ## Veículo
